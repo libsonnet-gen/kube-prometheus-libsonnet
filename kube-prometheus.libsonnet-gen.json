@@ -1,0 +1,11 @@
+{
+  "description": "kube-prometheus jsonnet library",
+  "groups": "monitoring.coreos.com",
+  "patchDir": "custom/monitoring",
+  "discover": {
+    "type": "github",
+    "repo": "https://github.com/prometheus-operator/kube-prometheus",
+    "crdPath": "manifests/setup",
+    "versionLimit": 4
+  }
+}
